@@ -1,0 +1,3 @@
+admin_user: $2y$10$dummyhash1234567890
+db_admin: $2y$10$dummyhash0987654321
+guest: $2y$10$dummyhash1111111111
